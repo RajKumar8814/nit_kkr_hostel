@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Bhisma Bhawan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+        <nav class="navbar scrolled">
+        <a href="index.html" class="nav-logo" style="display: flex; align-items: center;">
+            <img src="logonit.png" alt="NIT KKR Logo" style="height: 40px; margin-right: 10px;">
+            <span class="text-gradient" style="font-weight: 700; letter-spacing: 0.05em; font-size: 1.4rem;">BHISMA BHAWAN</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="index.html#fees" class="nav-link">Fee Structure</a>
+            <a href="index.html#location" class="nav-link">Location</a>
+            <a href="leave.html" class="nav-link">Leave Request</a>
+        </div>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+        <section class="section" style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding-top: 6rem; background: radial-gradient(circle at top right, rgba(139, 0, 0, 0.05), transparent 50%), radial-gradient(circle at bottom left, rgba(220, 38, 38, 0.05), transparent 50%);">
+
+        <div class="form-container">
+            <div class="glass-card">
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <i class="fas fa-user-circle text-gradient" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                    <h2 style="font-size: 2rem;">Hey there!</h2>
+                    <p style="color: var(--text-muted);">Welcome back! Sign in to your portal.</p>
+                </div>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label class="form-label" for="studentId">Student ID</label>
+                        <div style="position: relative;">
+                            <i class="fas fa-id-card" style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+                            <input type="text" id="studentId" class="form-control" style="padding-left: 2.5rem;" placeholder="e.g. 12015034" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="password">Password</label>
+                        <div style="position: relative;">
+                            <i class="fas fa-lock" style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+                            <input type="password" id="password" class="form-control" style="padding-left: 2.5rem;" placeholder="••••••••" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem;">
+                        <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; color: var(--text-muted);">
+                            <input type="checkbox"> Remember me
+                        </label>
+                        <a href="#" style="color: var(--primary); transition: var(--transition);">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                        Sign In <i class="fas fa-arrow-right" style="margin-left: 0.5rem;"></i>
+                    </button>
+
+                    <div style="text-align: center; margin-top: 1.5rem; color: var(--text-muted); font-size: 0.9rem;">
+                        Don't have an account? <a href="#" style="color: var(--primary);">Contact Admin</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
